@@ -1,6 +1,6 @@
 # Simulación de Carga de Servidor Web (Ornstein-Uhlenbeck)
 
-**Autores:** Andres Felipe Rondon Lara, Jesus Mateo Munevar Mendez
+**Autores:** Andres Felipe Rondon Lara y Jesus Mateo Munevar Mendez  
 **Curso:** Procesos Estocásticos
 
 ## Descripción
